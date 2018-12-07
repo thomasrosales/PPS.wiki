@@ -9,7 +9,7 @@ El proyecto cuenta con un archivo de configuración de nombre "configuration-aeg
 
 ## Archivo de Servicio
 
-Se creó un archivo, el cual se ejecuta al arranque del sistema de la Raspberry Pi. Este archivo se almacena en la dirección /etc/init.d/. Su nombre es "aeg". Este servicio se encarga de ejecutar el archivo py_connect_aeg_v7.py desarrollado hasta el momento. El mismo servicio tiene las siguientes propiedades:
+Se creó un archivo, el cual se ejecuta al arranque del sistema de la Raspberry Pi. Este archivo se almacena en la dirección /etc/init.d/. Su nombre es "aeg". Este servicio se encarga de ejecutar el archivo py_connect_aeg_v8.py desarrollado hasta el momento. El mismo servicio tiene las siguientes propiedades:
 
 ```
 sudo service aeg status

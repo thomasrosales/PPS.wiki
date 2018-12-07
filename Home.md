@@ -22,6 +22,3 @@ sudo service aeg force-reload
 ## py_connect_aeg_v8.py
 
 Este archivo de python es el encargado de obtener los datos de cada inversor, realizando la conexión con cada inversor (handhsake), obtener los datos desde las tramas, insertar en base de datos, realizar el seguimiento del script, entre otras tareas. El mismo si se quiere modificar debe configurar el archivo que se encuentra en /usr/local/***. Recordar que el mismo debe tener rutas absolutas (por ejemplo: /home/pi/...) y que al ser modificado se debe ejecutar el reinicio del servicio aeg, como se explicó anteriormente.
-
-
-Se necesita generar un programa o script que se inicie desde el arranque de la Raspberry Pi y que se ejecute en segundo plano. Esto se debe a que, si el script que monitorea los datos de los inversores deja de funcionar por un corte de energía eléctrica, cuando se inicia la Raspberry Pi nuevamente debe ejecutar este script. Para esto se crea un script que se encargue de iniciar nuestro programa de forma automática
